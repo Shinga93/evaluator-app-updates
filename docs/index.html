@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평가위원 지원 자동화 · 설치 안내</title>
+<meta name="description" content="평가위원 공고 수집부터 신청서·메일 작성까지 한 번에. Windows PC용 무료 베타.">
+<meta property="og:title" content="평가위원 지원 자동화 (베타)">
+<meta property="og:description" content="공고 수집부터 신청서·메일 작성까지 한 번에. Windows PC용.">
+<meta property="og:image" content="img/shot_list.png">
+<style>
+  :root{--ink:#1f2430;--sub:#5b6270;--line:#e4e6eb;--bg:#f6f7f9;--accent:#ff4b4b;--accent-d:#e03a3a}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;word-break:keep-all}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px;text-align:center;background:linear-gradient(180deg,#fff4f4 0%,#fff 100%)}
+  .badge{display:inline-block;font-size:13px;font-weight:600;color:#c2410c;background:#fff1e6;border-radius:999px;padding:3px 12px;margin-bottom:14px}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.25;margin:0 0 14px;letter-spacing:-.02em}
+  .lead{font-size:clamp(16px,2.4vw,19px);color:var(--sub);margin:0 0 28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 30px;border-radius:12px;box-shadow:0 6px 18px rgba(255,75,75,.28)}
+  .btn:hover{background:var(--accent-d)}
+  .meta{font-size:13px;color:var(--sub);margin-top:12px}
+  section{padding:48px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;margin:0 0 22px;letter-spacing:-.01em}
+  .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .feat{background:var(--bg);border-radius:14px;padding:18px}
+  .feat b{display:block;font-size:16px;margin-bottom:4px}
+  .feat span{font-size:14px;color:var(--sub)}
+  figure{margin:0 0 34px}
+  figure img{width:100%;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(20,30,50,.08)}
+  figcaption{font-size:15px;color:var(--sub);margin-top:10px}
+  figcaption b{color:var(--ink)}
+  ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+  ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:16px 18px}
+  ol.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:grid;place-items:center}
+  .warn{margin-top:8px;font-size:14px;background:#eef4ff;border-left:4px solid #3b6fe0;padding:10px 12px;border-radius:6px}
+  .note{font-size:14px;color:var(--sub)}
+  footer{padding:30px 0 50px;text-align:center;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="badge">베타</div>
+    <h1>평가위원 공고 찾기부터<br>지원 메일까지, 클릭 몇 번이면 끝</h1>
+    <p class="lead">흩어진 평가위원 모집 공고를 매일 한곳에 모으고,<br>신청서와 지원 메일을 내 정보로 자동 작성해 드립니다.</p>
+    <a class="btn" href="https://github.com/Shinga93/evaluator-app-updates/releases/download/installer/EvaluatorSupport_Setup.exe">⬇ 설치 파일 받기</a>
+    <div class="meta">Windows 10 · 11 PC · 무료 · 약 150MB</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>이런 점이 편해요</h2>
+    <div class="feats">
+      <div class="feat"><b>공고 자동 수집</b><span>기관 게시판 370여 곳과 위원나라·지원콕 공고를 매일 모아요</span></div>
+      <div class="feat"><b>신청서 자동 작성</b><span>공고마다 다른 양식에 내 프로필을 채워 넣어요</span></div>
+      <div class="feat"><b>메일 자동 작성</b><span>신청서와 증빙서류를 첨부한 지원 메일을 만들어요</span></div>
+      <div class="feat"><b>자차 소요시간</b><span>우리 집에서 평가 장소까지 걸리는 시간을 보고 고를 수 있어요</span></div>
+      <div class="feat"><b>내 정보는 내 PC에만</b><span>회원가입·로그인 없이, 프로필은 내 PC에 암호화해 저장해요</span></div>
+      <div class="feat"><b>AI 비용 0원</b><span>API 키나 유료 구독 없이 쓸 수 있어요</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>화면 미리보기</h2>
+    <figure>
+      <img src="img/shot_list.png" alt="공고 목록 화면" loading="lazy">
+      <figcaption><b>공고 목록</b> · 분야·지역·자격·자차 시간으로 걸러 보고, 마감 임박순으로 확인해요.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/shot_form.png" alt="신청서 자동작성 화면" loading="lazy">
+      <figcaption><b>신청서 자동작성</b> · 공고를 고르고 ‘자동작성 시작’을 누르면 신청서가 완성돼요.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/shot_mail.png" alt="메일 자동작성 화면" loading="lazy">
+      <figcaption><b>메일 자동작성</b> · 제목과 본문이 채워진 지원 메일을 내 메일 계정으로 보내요.</figcaption>
+    </figure>
+    <p class="note">화면의 이름·연락처는 예시 데이터입니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>설치 방법</h2>
+    <ol class="steps">
+      <li><div><b>설치 파일 받기</b><br>위의 ‘설치 파일 받기’ 버튼을 눌러 받은 파일을 실행하세요.</div></li>
+      <li><div><b>보호 경고가 뜨면 실행 허용</b><br>파란색 ‘Windows의 PC 보호’ 창이 뜰 수 있어요.
+        <div class="warn"><b>추가 정보</b>를 누른 뒤 <b>실행</b>을 누르세요. 아직 코드 서명이 없는 베타라서 뜨는 안내예요.</div></div></li>
+      <li><div><b>내 프로필 한 번 입력</b><br>프로그램이 열리면 ‘내 프로필’ 탭에 내 정보를 넣고, 공고를 골라 신청서·메일을 만드세요.</div></li>
+    </ol>
+    <p class="note" style="margin-top:16px">새 버전이 나오면 프로그램 안의 업데이트 버튼만 누르면 돼요. 다시 설치할 필요는 없어요.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>불편한 점이 있으면 알려 주세요</h2>
+    <p>프로그램 오른쪽 위의 <b>💡 개선 요청</b> 탭에서 오류나 바라는 기능을 바로 보낼 수 있어요. 공고 정보가 이상하면 공고 상세 화면에서 <b>이상 신고</b>를 눌러 주세요. 보내 주신 의견은 다음 업데이트에 반영합니다.</p>
+  </div>
+</section>
+
+<footer>평가위원 지원 자동화 · 베타</footer>
+</body>
+</html>
