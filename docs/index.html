@@ -20,6 +20,7 @@
   .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 30px;border-radius:12px;box-shadow:0 6px 18px rgba(255,75,75,.28)}
   .btn:hover{background:var(--accent-d)}
   .meta{font-size:13px;color:var(--sub);margin-top:12px}
+  .counts{font-size:12px;color:var(--sub);opacity:.75;margin-top:4px;min-height:19px}
   section{padding:48px 0;border-top:1px solid var(--line)}
   h2{font-size:24px;margin:0 0 22px;letter-spacing:-.01em}
   .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
@@ -46,6 +47,7 @@
     <p class="lead">흩어진 평가위원 모집 공고를 매일 한곳에 모으고,<br>신청서와 지원 메일을 내 정보로 자동 작성해 드립니다.</p>
     <a class="btn" href="https://github.com/Shinga93/evaluator-app-updates/releases/download/installer/EvaluatorSupport_Setup.exe">⬇ 설치 파일 받기</a>
     <div class="meta">Windows 10 · 11 PC · 무료 · 약 150MB</div>
+    <div class="counts" id="counts"></div>
   </div>
 </header>
 
@@ -103,5 +105,29 @@
 </section>
 
 <footer>평가위원 지원 자동화 · 베타</footer>
+<script>
+// 방문 수(브라우저마다 하루 한 번)와 설치 파일 다운로드 수. 못 받으면 그 숫자만 빼고 보여 줍니다.
+(async () => {
+  const today = new Date().toLocaleDateString('sv');
+  let fresh = false;
+  try { fresh = localStorage.getItem('visited') !== today; } catch (e) {}
+  const visits = fetch('https://zbggvqcuvyarkuwvtxfg.supabase.co/rest/v1/rpc/page_visit', {
+    method: 'POST', body: JSON.stringify({fresh}),
+    headers: {'Content-Type': 'application/json', apikey: 'sb_publishable_hz6ALFsvRLDPZZWYHSq3qg_08RgTiEm'}
+  }).then(async r => {
+    if (!r.ok) throw 0;
+    const n = await r.json();
+    try { localStorage.setItem('visited', today); } catch (e) {}
+    return '방문 ' + Number(n).toLocaleString() + '회';
+  }).catch(() => '');
+  const downloads = fetch('https://api.github.com/repos/Shinga93/evaluator-app-updates/releases/tags/installer').then(async r => {
+    if (!r.ok) throw 0;
+    const d = await r.json();
+    const before = Number((/이전 다운로드 (\d+)회/.exec(d.body || '') || [0, 0])[1]);
+    return '다운로드 ' + (before + d.assets.reduce((s, a) => s + a.download_count, 0)).toLocaleString() + '회';
+  }).catch(() => '');
+  document.getElementById('counts').textContent = (await Promise.all([visits, downloads])).filter(Boolean).join(' · ');
+})();
+</script>
 </body>
 </html>
