@@ -1,4 +1,6 @@
-# 평가위원 지원 자동화 PC 앱
+# 위원GO
+
+평가위원 지원 자동화 프로그램 (Windows PC 앱)
 
 **[설치 파일 받기](https://github.com/Shinga93/evaluator-app-updates/releases/download/installer/EvaluatorSupport_Setup.exe)** (Windows 10 이상)
 
