@@ -7,108 +7,106 @@
 <meta name="description" content="평가위원 공고 수집부터 신청서·메일 작성까지 한 번에. Windows PC용 무료 베타.">
 <meta property="og:title" content="위원GO · 평가위원 지원 자동화 프로그램 (베타)">
 <meta property="og:description" content="공고 수집부터 신청서·메일 작성까지 한 번에. Windows PC용.">
-<meta property="og:image" content="img/shot_list.png">
+<meta property="og:image" content="https://shinga93.github.io/evaluator-app-updates/img/og.png">
 <style>
-  :root{--ink:#1f2430;--sub:#5b6270;--line:#e4e6eb;--bg:#f6f7f9;--accent:#ff4b4b;--accent-d:#e03a3a}
+  :root{--ink:#17252d;--sub:#51636c;--line:#d5dee2;--teal:#0b6477;--navy:#0c3f5c}
   *{box-sizing:border-box}
-  body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;word-break:keep-all}
-  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
-  header{padding:64px 0 40px;text-align:center;background:linear-gradient(180deg,#fff4f4 0%,#fff 100%)}
-  .badge{display:inline-block;font-size:13px;font-weight:600;color:#c2410c;background:#fff1e6;border-radius:999px;padding:3px 12px;margin-bottom:14px}
-  h1{font-size:clamp(44px,9vw,72px);line-height:1.1;margin:0;letter-spacing:-.03em}
-  .sub{font-size:clamp(14px,2vw,17px);font-weight:600;color:var(--sub);margin:6px 0 26px}
-  .slogan{font-size:clamp(23px,3.8vw,34px);font-weight:700;line-height:1.3;margin:0 0 14px;letter-spacing:-.02em}
-  .lead{font-size:clamp(16px,2.4vw,19px);color:var(--sub);margin:0 0 28px}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 30px;border-radius:12px;box-shadow:0 6px 18px rgba(255,75,75,.28)}
-  .btn:hover{background:var(--accent-d)}
-  .meta{font-size:13px;color:var(--sub);margin-top:12px}
-  .counts{font-size:12px;color:var(--sub);opacity:.75;margin-top:4px;min-height:19px}
-  section{padding:48px 0;border-top:1px solid var(--line)}
-  h2{font-size:24px;margin:0 0 22px;letter-spacing:-.01em}
-  .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-  .feat{background:var(--bg);border-radius:14px;padding:18px}
-  .feat b{display:block;font-size:16px;margin-bottom:4px}
-  .feat span{font-size:14px;color:var(--sub)}
-  figure{margin:0 0 34px}
-  figure img{width:100%;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(20,30,50,.08)}
-  figcaption{font-size:15px;color:var(--sub);margin-top:10px}
-  figcaption b{color:var(--ink)}
-  ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
-  ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:16px 18px}
-  ol.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:grid;place-items:center}
-  .warn{margin-top:8px;font-size:14px;background:#eef4ff;border-left:4px solid #3b6fe0;padding:10px 12px;border-radius:6px}
-  .note{font-size:14px;color:var(--sub)}
-  footer{padding:30px 0 50px;text-align:center;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+  body{margin:0;font-family:"Noto Sans KR","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.65;word-break:keep-all}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{color:#fff;padding:60px 0 56px;background:radial-gradient(60% 150% at 88% 118%,rgba(206,122,52,.92),rgba(178,98,62,.55) 36%,transparent 68%),linear-gradient(100deg,#0a1f38 0%,#0c3f5c 42%,#146a7c 78%,#23808a 100%)}
+  .name{display:flex;align-items:center;gap:14px}
+  h1{font-size:clamp(40px,7vw,60px);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin:0}
+  .beta{font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.6);border-radius:4px;padding:1px 8px}
+  .sub{margin:6px 0 40px;font-size:16px;color:rgba(255,255,255,.88)}
+  .slogan{font-size:clamp(23px,3.8vw,34px);font-weight:700;line-height:1.35;letter-spacing:-.02em;margin:0 0 28px}
+  .btn{display:inline-block;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;font-size:18px;padding:13px 28px;border-radius:6px}
+  .btn:hover{background:#e8f1f3}
+  .btn:focus-visible{outline:3px solid #f3bd74;outline-offset:3px}
+  .meta{font-size:14px;color:rgba(255,255,255,.9);margin-top:14px}
+  .counts{font-size:13px;color:rgba(255,255,255,.8);min-height:21px}
+  .feature{padding:72px 0 0}
+  h2{font-size:clamp(24px,3.6vw,32px);line-height:1.3;letter-spacing:-.02em;margin:0 0 10px}
+  .feature h2 span{color:var(--teal);margin-right:.35em}
+  .feature p{font-size:17px;color:var(--sub);margin:0 0 26px;max-width:44em}
+  figure{margin:0 0 30px}
+  figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+  figure.console img{width:auto;max-width:100%;border-color:#0c0c0c}
+  figure.paper{max-width:760px}
+  figcaption{font-size:14px;color:var(--sub);margin-top:8px}
+  .plain{border-top:1px solid var(--line);margin-top:56px;padding-top:44px}
+  .plain h2{font-size:24px}
+  .plain p{margin:0 0 10px}
+  ol{margin:0 0 18px;padding-left:1.4em}
+  ol li{margin-bottom:10px;padding-left:.3em}
+  ol li::marker{color:var(--teal);font-weight:700}
+  .again{margin:26px 0 0}
+  .again .btn{background:#0f7385;color:#fff}
+  .again .btn:hover{background:#0b5c6b}
+  footer{margin-top:64px;padding:24px 0 40px;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+  @media (max-width:640px){.wrap{padding:0 18px}header{padding:40px 0}.sub{margin-bottom:30px}.feature{padding-top:52px}.feature p{font-size:16px;margin-bottom:20px}figure.console img{width:100%}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="badge">베타</div>
-    <h1>위원GO</h1>
+    <div class="name"><h1>위원GO</h1><span class="beta">베타</span></div>
     <p class="sub">평가위원 지원 자동화 프로그램</p>
     <p class="slogan">평가위원 공고 찾기부터<br>지원 메일까지, 클릭 몇 번이면 끝</p>
-    <p class="lead">흩어진 평가위원 모집 공고를 매일 한곳에 모으고,<br>신청서와 지원 메일을 내 정보로 자동 작성해 드립니다.</p>
-    <a class="btn" href="https://github.com/Shinga93/evaluator-app-updates/releases/download/installer/EvaluatorSupport_Setup.exe">⬇ 설치 파일 받기</a>
+    <a class="btn" href="https://github.com/Shinga93/evaluator-app-updates/releases/download/installer/EvaluatorSupport_Setup.exe">설치 파일 받기</a>
     <div class="meta">Windows 10 · 11 PC · 무료 · 약 150MB</div>
     <div class="counts" id="counts"></div>
   </div>
 </header>
 
-<section>
-  <div class="wrap">
-    <h2>이런 점이 편해요</h2>
-    <div class="feats">
-      <div class="feat"><b>공고 자동 수집</b><span>기관 게시판 370여 곳과 위원나라·지원콕 공고를 매일 모아요</span></div>
-      <div class="feat"><b>신청서 자동 작성</b><span>공고마다 다른 양식에 내 프로필을 채워 넣어요</span></div>
-      <div class="feat"><b>메일 자동 작성</b><span>신청서와 증빙서류를 첨부한 지원 메일을 만들어요</span></div>
-      <div class="feat"><b>자차 소요시간</b><span>우리 집에서 평가 장소까지 걸리는 시간을 보고 고를 수 있어요</span></div>
-      <div class="feat"><b>내 정보는 내 PC에만</b><span>회원가입·로그인 없이, 프로필은 내 PC에 암호화해 저장해요</span></div>
-      <div class="feat"><b>AI 비용 0원</b><span>API 키나 유료 구독 없이 쓸 수 있어요</span></div>
-    </div>
-  </div>
-</section>
+<main class="wrap">
+  <section class="feature">
+    <h2><span>1</span>공고 자동 수집</h2>
+    <p>파이썬 수집 프로그램이 기관 게시판 340여 곳을 매일 돌며 새 공고를 모읍니다. 모인 공고는 유형별 개수와 함께 한 목록에 나오고, 분야·지역·자격과 집에서 걸리는 자차 시간으로 골라 볼 수 있습니다.</p>
+    <figure class="console"><a href="img/collect.webp"><picture><source media="(max-width:640px)" srcset="img/collect_m.webp"><img src="img/collect.webp" alt="기관 게시판 346곳을 차례로 수집하는 파이썬 실행 화면" loading="lazy"></picture></a><figcaption>게시판을 차례로 확인하는 수집 화면</figcaption></figure>
+    <figure><a href="img/list.webp"><picture><source media="(max-width:640px)" srcset="img/list_m.webp"><img src="img/list.webp" alt="유형별 공고 개수와 마감 임박순 공고가 보이는 공고 목록 화면" loading="lazy"></picture></a><figcaption>공고 목록 (2026년 12월 27일 화면)</figcaption></figure>
+  </section>
 
-<section>
-  <div class="wrap">
-    <h2>화면 미리보기</h2>
-    <figure>
-      <img src="img/shot_list.png" alt="공고 목록 화면" loading="lazy">
-      <figcaption><b>공고 목록</b> · 분야·지역·자격·자차 시간으로 걸러 보고, 마감 임박순으로 확인해요.</figcaption>
-    </figure>
-    <figure>
-      <img src="img/shot_form.png" alt="신청서 자동작성 화면" loading="lazy">
-      <figcaption><b>신청서 자동작성</b> · 공고를 고르고 ‘자동작성 시작’을 누르면 신청서가 완성돼요.</figcaption>
-    </figure>
-    <figure>
-      <img src="img/shot_mail.png" alt="메일 자동작성 화면" loading="lazy">
-      <figcaption><b>메일 자동작성</b> · 제목과 본문이 채워진 지원 메일을 내 메일 계정으로 보내요.</figcaption>
-    </figure>
-    <p class="note">화면의 이름·연락처는 예시 데이터입니다.</p>
-  </div>
-</section>
+  <section class="feature">
+    <h2><span>2</span>공고문 원문 보기</h2>
+    <p>첨부 파일을 따로 내려받지 않아도 공고문을 바로 읽을 수 있습니다. 모집기간, 모집분야, 자격조건처럼 먼저 확인할 부분은 형광펜으로 표시됩니다.</p>
+    <figure class="paper"><a href="img/original.webp"><picture><img src="img/original.webp" alt="모집기간과 자격조건에 형광펜이 표시된 공고문 원문" loading="lazy"></picture></a></figure>
+  </section>
 
-<section>
-  <div class="wrap">
+  <section class="feature">
+    <h2><span>3</span>신청서 자동작성</h2>
+    <p>내 프로필을 한 번 입력해 두면 공고에 첨부된 신청서 양식에 인적사항, 학력, 경력, 자격증이 채워집니다. 완성된 한글 파일은 열어서 고칠 수 있습니다.</p>
+    <figure class="paper"><a href="img/form.webp"><picture><img src="img/form.webp" alt="예시 인물 김예시의 정보가 채워진 평가위원 등록 신청서" loading="lazy"></picture></a><figcaption>예시 정보로 작성한 신청서</figcaption></figure>
+  </section>
+
+  <section class="feature">
+    <h2><span>4</span>메일 자동작성</h2>
+    <p>제목과 본문이 채워지고 신청서와 증빙서류가 첨부됩니다. 내용을 확인하고 보내기를 누르면 내 메일 계정으로 발송됩니다.</p>
+    <figure><a href="img/mail.webp"><picture><source media="(max-width:640px)" srcset="img/mail_m.webp"><img src="img/mail.webp" alt="제목, 본문, 첨부파일이 채워진 메일 자동작성 화면" loading="lazy"></picture></a><figcaption>예시 정보로 작성한 메일</figcaption></figure>
+  </section>
+
+  <section class="plain">
+    <h2>개인정보</h2>
+    <p>회원가입 없이 쓰며, 프로필은 내 PC에 암호화해 저장합니다. 자차 시간을 계산할 때는 입력한 주소가 서버로 전송됩니다.</p>
+  </section>
+
+  <section class="plain">
     <h2>설치 방법</h2>
-    <ol class="steps">
-      <li><div><b>설치 파일 받기</b><br>위의 ‘설치 파일 받기’ 버튼을 눌러 받은 파일을 실행하세요.</div></li>
-      <li><div><b>보호 경고가 뜨면 실행 허용</b><br>파란색 ‘Windows의 PC 보호’ 창이 뜰 수 있어요.
-        <div class="warn"><b>추가 정보</b>를 누른 뒤 <b>실행</b>을 누르세요. 아직 코드 서명이 없는 베타라서 뜨는 안내예요.</div></div></li>
-      <li><div><b>내 프로필 한 번 입력</b><br>프로그램이 열리면 ‘내 프로필’ 탭에 내 정보를 넣고, 공고를 골라 신청서·메일을 만드세요.</div></li>
+    <ol>
+      <li>설치 파일을 받아 실행합니다.</li>
+      <li>‘Windows의 PC 보호’ 창이 뜨면 <b>추가 정보</b>를 누른 뒤 <b>실행</b>을 누릅니다. 아직 코드 서명이 없는 베타라서 뜨는 안내입니다.</li>
+      <li>‘내 프로필’ 탭에 내 정보를 입력하고 공고를 고릅니다.</li>
     </ol>
-    <p class="note" style="margin-top:16px">새 버전이 나오면 프로그램 안의 업데이트 버튼만 누르면 돼요. 다시 설치할 필요는 없어요.</p>
-  </div>
-</section>
+    <p>새 버전은 프로그램 안의 업데이트 버튼으로 받습니다.</p>
+    <p class="again"><a class="btn" href="https://github.com/Shinga93/evaluator-app-updates/releases/download/installer/EvaluatorSupport_Setup.exe">설치 파일 받기</a></p>
+  </section>
 
-<section>
-  <div class="wrap">
-    <h2>불편한 점이 있으면 알려 주세요</h2>
-    <p>프로그램 오른쪽 위의 <b>💡 개선 요청</b> 탭에서 오류나 바라는 기능을 바로 보낼 수 있어요. 공고 정보가 이상하면 공고 상세 화면에서 <b>이상 신고</b>를 눌러 주세요. 보내 주신 의견은 다음 업데이트에 반영합니다.</p>
-  </div>
-</section>
+  <section class="plain">
+    <h2>의견 보내기</h2>
+    <p>오류나 바라는 기능은 프로그램 오른쪽 위 <b>개선 요청</b> 탭에서 보낼 수 있습니다.</p>
+  </section>
+</main>
 
-<footer>위원GO · 평가위원 지원 자동화 프로그램 · 베타</footer>
+<footer><div class="wrap">위원GO · 평가위원 지원 자동화 프로그램 · 베타</div></footer>
 <script>
 // 방문 수(브라우저마다 하루 한 번)와 설치 파일 다운로드 수. 못 받으면 그 숫자만 빼고 보여 줍니다.
 (async () => {
